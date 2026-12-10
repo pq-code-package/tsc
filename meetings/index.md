@@ -1,4 +1,7 @@
 # Minutes and agenda
+* 2026-12-09 : [agenda/minutes](2026-12-09/minutes.md)
+* 2026-11-05 : [agenda/minutes](2026-11-05/minutes.md)
+* 2026-10-01 : [agenda/minutes](2026-10-01/minutes.md)
 * 2026-03-19 : [agenda/minutes](2026-03-19/minutes.md)
 * 2026-02-05 : [agenda/minutes](2026-02-05/minutes.md)
 * 2026-01-08 : [agenda/minutes](2026-01-08/minutes.md)
